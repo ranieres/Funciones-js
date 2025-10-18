@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.caja {
+    width: 200px;
+  height: 200px;
+  
+}
+
+#cuadro1 {
+  background-color: blue;
+}
+
+
+#cuadro2 {
+  background-color: red;
+}
+
+
+#cuadro3 {
+  background-color: green;
+}
+
+
+#cuadro4 {
+  background-color: yellow;
+}
